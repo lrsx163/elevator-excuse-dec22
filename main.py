@@ -1,4 +1,4 @@
-"""Write the one-line elevator excuse to /output/entry.txt."""
+"""Write the elevator's one-line excuse (145 chars) to /output/entry.txt."""
 
 import os
 
